@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/05/18 19:48:02.000.099,=C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/05/18 19:51:27.000.441,=C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit2.pas</Transaction>
+    <Transaction>2026/05/18 19:52:00.000.834,=C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2026/05/18 19:53:12.000.729,=C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit4.pas</Transaction>
+    <Transaction>2026/05/18 19:54:32.000.858,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit4.dfm=C:\Avaliacao\uInsereVenda.dfm</Transaction>
+    <Transaction>2026/05/18 19:54:32.000.858,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit4.pas=C:\Avaliacao\uInsereVenda.pas</Transaction>
+    <Transaction>2026/05/18 19:54:51.000.454,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit3.dfm=C:\Avaliacao\uInsereCarro.dfm</Transaction>
+    <Transaction>2026/05/18 19:54:51.000.454,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit3.pas=C:\Avaliacao\uInsereCarro.pas</Transaction>
+    <Transaction>2026/05/18 19:54:59.000.566,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit2.pas=C:\Avaliacao\uInsereCliente.pas</Transaction>
+    <Transaction>2026/05/18 19:54:59.000.566,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit2.dfm=C:\Avaliacao\uInsereCliente.dfm</Transaction>
+    <Transaction>2026/05/18 19:55:15.000.232,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Avaliacao\uPrincipal.pas</Transaction>
+    <Transaction>2026/05/18 19:55:15.000.232,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Avaliacao\uPrincipal.dfm</Transaction>
+    <Transaction>2026/05/18 19:55:25.000.541,C:\Users\gabri\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Avaliacao\pAvaliacao.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
