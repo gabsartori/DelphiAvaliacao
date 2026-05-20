@@ -51,7 +51,7 @@ begin
 
       try
          NovaVenda.CodVenda := 100 + i;
-         NovaVenda.CodCarro := i + 00;
+         NovaVenda.CodCarro := i + 200;
          NovaVenda.CodCliente := 10 + i;
          NovaVenda.DtaVenda := DateToStr(Now);
          NovaVenda.VlrVenda := 5000.00 + i;
